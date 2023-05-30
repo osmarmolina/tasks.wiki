@@ -129,7 +129,7 @@
 
 * **URL**
   
-  {URLBase}}/tasks/:id
+  {{URLBase}}/tasks/:id
 
 * **Method:**
 
