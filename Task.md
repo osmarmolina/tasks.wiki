@@ -27,7 +27,7 @@
   
   * **StatusCode:** 200 <br />
   * **Content:** 
-    ```js
+```js
 {
     "error": false,
     "results": [
@@ -50,7 +50,7 @@
         }
     ]
 }
-    ```
+```
 * **Error Response**
 
   * **StatusCode:** 400 <br />
@@ -92,7 +92,7 @@
   
   * **StatusCode:** 200 <br />
   * **Content:** 
-    ```js
+```js
 {
     "error": false,
     "results": [
@@ -134,17 +134,17 @@
     "num_reg": 100,
     "page": 1
 }
-    ```
+```
 * **Error Response**
 
   * **StatusCode:** 404 <br />
   * **Content:** 
-    ```js
+```js
 {
     "error": true,
     "message": "\"task\" is not allowed"
 }
-    ```
+```
 
 # Update
 
@@ -178,7 +178,7 @@
   
   * **StatusCode:** 200 <br />
   * **Content:** 
-    ```js
+```js
 {
     "description": "Tarea de creacion de Api actualizada",
     "task_id": "tsk_6-661e32b549bf",
@@ -190,12 +190,12 @@
     ],
     "tags": ["nodejs", "express", "javascript", "mysql"]
 }
-    ```
+```
 * **Error Response**
 
   * **StatusCode:** 400 <br />
   * **Content:** 
-    ```js
+```js
 {
     "error": false,
     "results": [
@@ -217,7 +217,7 @@
         }
     ]
 }
-    ```
+```
 
 # Delete
 
@@ -240,7 +240,7 @@
   
   * **StatusCode:** 200 <br />
   * **Content:** 
-    ```js
+```js
 {
     "error": false,
     "results": [
@@ -263,14 +263,14 @@
         }
     ]
 }
-    ```
+```
 * **Error Response**
 
   * **StatusCode:** 404 <br />
   * **Content:** 
-    ```js
+```js
 {
     "error": true,
     "message": "Task not found"
 }
-    ```
+```
