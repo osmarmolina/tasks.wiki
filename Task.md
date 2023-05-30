@@ -28,14 +28,38 @@
   * **StatusCode:** 200 <br />
   * **Content:** 
     ```js
-
+{
+    "error": false,
+    "results": [
+        {
+            "id": 19,
+            "title": "Tarea de creacion de Api",
+            "description": "Una api para administrar tareas y usuarios",
+            "task_id": "tsk_6-661e32b549bf",
+            "status": 0,
+            "is_public": 1,
+            "tags": [
+                "nodejs",
+                "MySql",
+                "express"
+            ],
+            "created_user_id": "usr_c-6c18be0deabe",
+            "created_by_name": "osmar",
+            "id_user_in_charge": "usr_a-c47972c7600a",
+            "name_user_in_charge": "andres"
+        }
+    ]
+}
     ```
 * **Error Response**
 
-  * **StatusCode:** 404 <br />
+  * **StatusCode:** 400 <br />
   * **Content:** 
     ```js
-
+{
+    "error": true,
+    "message": "The task is already in use"
+}
     ```
 
 # Search
@@ -69,14 +93,57 @@
   * **StatusCode:** 200 <br />
   * **Content:** 
     ```js
-
+{
+    "error": false,
+    "results": [
+        {
+            "title": "Segunda tarea",
+            "description": "Api de creacion de tareas actualizada 2",
+            "task_id": "tsk_8-fa0f25303c8a",
+            "status": 1,
+            "is_public": 0,
+            "tags": [
+                "nodejs",
+                "MySql"
+            ],
+            "created_user_id": "usr_c-6c18be0deabe",
+            "created_by_name": "osmar",
+            "id_user_in_charge": "usr_a-c47972c7600a",
+            "name_user_in_charge": "andres",
+            "share_with_users": []
+        },
+        {
+            "title": "Tarea de creacion de Api",
+            "description": "Una api para administrar tareas y usuarios",
+            "task_id": "tsk_6-661e32b549bf",
+            "status": 0,
+            "is_public": 1,
+            "tags": [
+                "nodejs",
+                "MySql",
+                "express"
+            ],
+            "created_user_id": "usr_c-6c18be0deabe",
+            "created_by_name": "osmar",
+            "id_user_in_charge": "usr_a-c47972c7600a",
+            "name_user_in_charge": "andres",
+            "share_with_users": []
+        }
+    ],
+    "total_reg": 2,
+    "num_reg": 100,
+    "page": 1
+}
     ```
 * **Error Response**
 
   * **StatusCode:** 404 <br />
   * **Content:** 
     ```js
-
+{
+    "error": true,
+    "message": "\"task\" is not allowed"
+}
     ```
 
 # Update
@@ -112,14 +179,44 @@
   * **StatusCode:** 200 <br />
   * **Content:** 
     ```js
-
+{
+    "description": "Tarea de creacion de Api actualizada",
+    "task_id": "tsk_6-661e32b549bf",
+    "status": true,
+    "shared_by_users": [
+        "usr_a-d0fdc98456fa",
+        "usr_a-c47972c7600a",
+        "usr_6-846f406ec8b9"
+    ],
+    "tags": ["nodejs", "express", "javascript", "mysql"]
+}
     ```
 * **Error Response**
 
-  * **StatusCode:** 404 <br />
+  * **StatusCode:** 400 <br />
   * **Content:** 
     ```js
-
+{
+    "error": false,
+    "results": [
+        {
+            "description": "Tarea de creacion de Api actualizada",
+            "task_id": "tsk_6-661e32b549bf",
+            "status": true,
+            "shared_by_users": [
+                "usr_a-d0fdc98456fa",
+                "usr_a-c47972c7600a",
+                "usr_6-846f406ec8b9"
+            ],
+            "tags": [
+                "nodejs",
+                "express",
+                "javascript",
+                "mysql"
+            ]
+        }
+    ]
+}
     ```
 
 # Delete
@@ -144,12 +241,36 @@
   * **StatusCode:** 200 <br />
   * **Content:** 
     ```js
-
+{
+    "error": false,
+    "results": [
+        {
+            "id": 19,
+            "title": "Tarea de creacion de Api",
+            "description": "Tarea de creacion de Api actualizada",
+            "task_id": "tsk_6-661e32b549bf",
+            "status": 1,
+            "is_public": 1,
+            "tags": [
+                "nodejs",
+                "MySql",
+                "express"
+            ],
+            "created_user_id": "usr_c-6c18be0deabe",
+            "created_by_name": "osmar",
+            "id_user_in_charge": "usr_a-c47972c7600a",
+            "name_user_in_charge": "andres"
+        }
+    ]
+}
     ```
 * **Error Response**
 
   * **StatusCode:** 404 <br />
   * **Content:** 
     ```js
-
+{
+    "error": true,
+    "message": "Task not found"
+}
     ```
