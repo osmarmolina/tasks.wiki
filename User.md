@@ -170,13 +170,26 @@
   
   * **StatusCode:** 200 <br />
   * **Content:** 
-    ```js
-
-    ```
+```js
+{
+    "error": false,
+    "results": [
+        {
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiVGVzdGVyIiwidXNlcm5hbWUiOiJ0ZXN0ZXIiLCJ1c2VyX2lkIjoidXNyX2QtNTU0ZWRjNWMzNDNhIiwiaWF0IjoxNjg1NDc4MTY5LCJleHAiOjE2ODU1NjQ1Njl9.HAafhs9V4dbmDVlViReO9AQueyh5jqxy26sIC0RzduQ",
+            "user_id": "usr_d-554edc5c343a",
+            "name": "Tester",
+            "username": "tester"
+        }
+    ]
+}
+```
 * **Error Response**
 
   * **StatusCode:** 404 <br />
   * **Content:** 
-    ```js
-
-    ```
+```js
+{
+    "error": true,
+    "message": "wrong password or user"
+}
+```
