@@ -55,12 +55,12 @@
 
   * **StatusCode:** 400 <br />
   * **Content:** 
-    ```js
+```js
 {
     "error": true,
     "message": "The task is already in use"
 }
-    ```
+```
 
 # Search
 
