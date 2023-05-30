@@ -17,7 +17,7 @@
 {
   "title": "",           // Must be a valid string. Must be required 
   "description": "",     // Must be a valid string. Limit 255 characters. Must be required
-  "is_public": "",       // Must be a valid boolean (true or false). Must be required
+  "is_public": false,       // Must be a valid boolean (true or false). Must be required
   "user_in_charge": "",  // Must be a valid user_id from an existing user. Must be required
   "tags": [],            // Must be a valid Array of strings. 
 }
